@@ -1,0 +1,146 @@
+{
+  "n_valid_k": 308,
+  "summary": {
+    "B0_persist_F000": {
+      "fermi_rmse_mean": 4.8712288426794785,
+      "fermi_rmse_median": 4.592542216059693,
+      "fermi_rmse_max": 12.9087317238645,
+      "argmax_ik": 229,
+      "star_mean_fermi_rmse": 5.263498762958848,
+      "asfroh_wins_fermi": 308,
+      "aligned_rmse_mean": 4.09654787098698,
+      "aligned_rmse_max": 12.9082085755651,
+      "maxabs_mean": 8.817140168369697,
+      "maxabs_max": 18.357080638431,
+      "asfroh_wins_aligned": 308
+    },
+    "Bnear_persist_Fm005": {
+      "fermi_rmse_mean": 4.6192425439193325,
+      "fermi_rmse_median": 4.3782379093488295,
+      "fermi_rmse_max": 10.204276262825486,
+      "argmax_ik": 229,
+      "star_mean_fermi_rmse": 4.939550737327767,
+      "asfroh_wins_fermi": 308,
+      "aligned_rmse_mean": 3.8698387514756507,
+      "aligned_rmse_max": 10.198073088174404,
+      "maxabs_mean": 8.360433711753327,
+      "maxabs_max": 14.940547095411816,
+      "asfroh_wins_aligned": 308
+    },
+    "B6_band_linear_extrap": {
+      "fermi_rmse_mean": 5.881346562975484,
+      "fermi_rmse_median": 5.450556503771069,
+      "fermi_rmse_max": 23.865170286556936,
+      "argmax_ik": 115,
+      "star_mean_fermi_rmse": 6.564780044263442,
+      "asfroh_wins_fermi": 308,
+      "aligned_rmse_mean": 5.003847160523282,
+      "aligned_rmse_max": 23.78087453219348,
+      "maxabs_mean": 10.669983111393499,
+      "maxabs_max": 36.02984601316772,
+      "asfroh_wins_aligned": 308
+    },
+    "EQ8_svd_H_extrap": {
+      "fermi_rmse_mean": 3.286361787545947,
+      "fermi_rmse_median": 3.1963842740710016,
+      "fermi_rmse_max": 13.154670703301873,
+      "argmax_ik": 115,
+      "star_mean_fermi_rmse": 3.511558293558518,
+      "asfroh_wins_fermi": 2,
+      "aligned_rmse_mean": 1.2043791898973255,
+      "aligned_rmse_max": 13.000994612163096,
+      "maxabs_mean": 4.927766809011058,
+      "maxabs_max": 36.03809068769993,
+      "asfroh_wins_aligned": 69
+    },
+    "EQ8_C0_H_extrap": {
+      "fermi_rmse_mean": 3.2887181778497316,
+      "fermi_rmse_median": 3.199168198386865,
+      "fermi_rmse_max": 13.156651327022661,
+      "argmax_ik": 115,
+      "star_mean_fermi_rmse": 3.5140311987,
+      "asfroh_wins_fermi": 2,
+      "aligned_rmse_mean": 1.2044210300440434,
+      "aligned_rmse_max": 13.00504427651498,
+      "maxabs_mean": 4.928143323131347,
+      "maxabs_max": 36.03808061230705,
+      "asfroh_wins_aligned": 57
+    },
+    "RC16_seed0": {
+      "fermi_rmse_mean": 3.2600376167632916,
+      "fermi_rmse_median": 3.1991728466996516,
+      "fermi_rmse_max": 8.73923257066676,
+      "argmax_ik": 229,
+      "star_mean_fermi_rmse": 3.394645587768328,
+      "asfroh_wins_fermi": 0,
+      "aligned_rmse_mean": 1.1766753619316916,
+      "aligned_rmse_max": 8.732191234145132,
+      "maxabs_mean": 4.842909001359872,
+      "maxabs_max": 22.911910896402404,
+      "asfroh_wins_aligned": 55
+    },
+    "RC16_seed1": {
+      "fermi_rmse_mean": 3.2600370775848693,
+      "fermi_rmse_median": 3.1991727245752255,
+      "fermi_rmse_max": 8.739228161537104,
+      "argmax_ik": 115,
+      "star_mean_fermi_rmse": 3.3946449519787034,
+      "asfroh_wins_fermi": 0,
+      "aligned_rmse_mean": 1.176675285744192,
+      "aligned_rmse_max": 8.732186047320287,
+      "maxabs_mean": 4.84290906324603,
+      "maxabs_max": 22.911910896294724,
+      "asfroh_wins_aligned": 55
+    },
+    "RC16_seed2": {
+      "fermi_rmse_mean": 3.2600376590690625,
+      "fermi_rmse_median": 3.199172518062542,
+      "fermi_rmse_max": 8.739228352079133,
+      "argmax_ik": 229,
+      "star_mean_fermi_rmse": 3.394645521733979,
+      "asfroh_wins_fermi": 0,
+      "aligned_rmse_mean": 1.1766751971455733,
+      "aligned_rmse_max": 8.73218626310126,
+      "maxabs_mean": 4.842909030080519,
+      "maxabs_max": 22.911910896327566,
+      "asfroh_wins_aligned": 55
+    },
+    "AS_FROH_q16": {
+      "fermi_rmse_mean": 3.268982056341037,
+      "fermi_rmse_median": 3.20969913634273,
+      "fermi_rmse_max": 8.751704457798317,
+      "argmax_ik": 115,
+      "star_mean_fermi_rmse": 3.4041396525517698,
+      "asfroh_wins_fermi": null,
+      "aligned_rmse_mean": 1.1769357928948778,
+      "aligned_rmse_max": 8.746533716885219,
+      "maxabs_mean": 4.84432782297714,
+      "maxabs_max": 22.911907512308503,
+      "asfroh_wins_aligned": null
+    },
+    "LEGACY_equal_rank_h": {
+      "fermi_rmse_mean": 5.133430501067035,
+      "fermi_rmse_median": 4.364030630700246,
+      "fermi_rmse_max": 165.3516740263209,
+      "argmax_ik": 22,
+      "star_mean_fermi_rmse": 5.366768366000117,
+      "asfroh_wins_fermi": 308
+    }
+  },
+  "placeholder_contaminated_k": [
+    115,
+    229
+  ],
+  "supplementary_mean_fermi_rmse_excluding_placeholder_k": {
+    "B0_persist_F000": 4.818696144109927,
+    "Bnear_persist_Fm005": 4.582739055560967,
+    "B6_band_linear_extrap": 5.7638052314495605,
+    "EQ8_svd_H_extrap": 3.2218630366818357,
+    "EQ8_C0_H_extrap": 3.2242218829980285,
+    "RC16_seed0": 3.224225891866894,
+    "RC16_seed1": 3.2242253736620117,
+    "RC16_seed2": 3.224225962775492,
+    "AS_FROH_q16": 3.2331472695891232
+  },
+  "legacy_equal_rank_h_status": "NOT REPRODUCIBLE: generating code absent from V4; outside k=22 it equals the unextrapolated F=-0.05 projected spectrum within 0.59 meV (median 4e-4 meV); k=22 value 165.35 meV is inconsistent with its 9 valid symmetry partners (~4.97 meV) -> implementation artifact. Retained for transparency only."
+}

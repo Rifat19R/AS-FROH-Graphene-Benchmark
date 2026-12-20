@@ -1,0 +1,24 @@
+{
+  "n_valid": 308,
+  "max_abs_pred_diff_ev": 3.907985046680551e-13,
+  "max_abs_rmse_diff_mev": 6.647837835771497e-11,
+  "tolerance": {
+    "pred_ev": 1e-08,
+    "rmse_mev": 1e-06
+  },
+  "equivalent_to_frozen_v4": true,
+  "means_mev": {
+    "B0": 4.8712288426794785,
+    "Bnear": 4.619242543919331,
+    "AS_FROH": 3.268982056341025
+  },
+  "frozen_means_mev": {
+    "B0": 4.8712288426794785,
+    "Bnear": 4.619242543919331,
+    "AS_FROH": 3.268982056341735
+  },
+  "wins_vs_B0": 308,
+  "wins_vs_Bnear": 308,
+  "scoring_time_s": 0.11274515999684809,
+  "scored_csv_sha256": "5473f0abba4e8ebba62ad72d76d9e76cd563a21861681a263d8edc71f0698302"
+}

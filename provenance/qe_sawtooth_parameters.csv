@@ -1,0 +1,6 @@
+case_id,nominal_field_V_per_A,eamp_au,edir,emaxpos,eopreg,source_xml_line,matching_duplicate_xml,xml_excerpt
+ecut_ref_120_cg,0,0.0,3,0.85,0.1,8210,True,"<sawtoothEnergy eamp=""0.0000000000000000"" eopreg=""0.10000000000000001"" emaxpos=""0.84999999999999998"" edir=""3"">1.110283572210110E-012</sawtoothEnergy>"
+F_m005_cg,-0.05,-0.000972345271,3,0.85,0.1,8210,True,"<sawtoothEnergy eamp=""-9.7234527100000000E-004"" eopreg=""0.10000000000000001"" emaxpos=""0.84999999999999998"" edir=""3"">-1.258022631880275E-005</sawtoothEnergy>"
+F_p020_cg,0.2,0.003889381086,3,0.85,0.1,8210,True,"<sawtoothEnergy eamp=""3.8893810860000000E-003"" eopreg=""0.10000000000000001"" emaxpos=""0.84999999999999998"" edir=""3"">-2.003963796864972E-004</sawtoothEnergy>"
+ecut_hi_140_cg,0,0.0,3,0.85,0.1,8210,True,"<sawtoothEnergy eamp=""0.0000000000000000"" eopreg=""0.10000000000000001"" emaxpos=""0.84999999999999998"" edir=""3"">9.155243123656745E-014</sawtoothEnergy>"
+vac_hi_25_cg,0,0.0,3,0.85,0.1,8210,True,"<sawtoothEnergy eamp=""0.0000000000000000"" eopreg=""0.10000000000000001"" emaxpos=""0.84999999999999998"" edir=""3"">1.053350251431678E-012</sawtoothEnergy>"

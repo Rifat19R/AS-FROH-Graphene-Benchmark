@@ -1,0 +1,85 @@
+{
+  "host": "Intel i7-8565U (4 logical CPUs), 5.8 GiB RAM visible to WSL2; see env/ files",
+  "inference_repeats": [
+    {
+      "repeat": 0,
+      "process_wall_s": 97.81,
+      "peak_rss_mb": 81.97265625,
+      "io_s": 50.65575893998903,
+      "inference_s": 32.55945390002307,
+      "target_files_opened": 0,
+      "pred_sha256": "e965e9bba0086cc62b27f798ccb40a20be5524f2e8b84c3efd9f2d31f1eac943"
+    },
+    {
+      "repeat": 1,
+      "process_wall_s": 86.45,
+      "peak_rss_mb": 82.26953125,
+      "io_s": 49.11797591996583,
+      "inference_s": 27.24798636001651,
+      "target_files_opened": 0,
+      "pred_sha256": "e965e9bba0086cc62b27f798ccb40a20be5524f2e8b84c3efd9f2d31f1eac943"
+    },
+    {
+      "repeat": 2,
+      "process_wall_s": 55.21,
+      "peak_rss_mb": 82.1796875,
+      "io_s": 37.47630518996448,
+      "inference_s": 8.61357339003007,
+      "target_files_opened": 0,
+      "pred_sha256": "e965e9bba0086cc62b27f798ccb40a20be5524f2e8b84c3efd9f2d31f1eac943"
+    }
+  ],
+  "inference_compute_s": {
+    "min": 8.61357339003007,
+    "max": 32.55945390002307,
+    "per_k_ms_mean": 74.04871607150396
+  },
+  "wavefunction_io_s": {
+    "min": 37.47630518996448,
+    "max": 50.65575893998903
+  },
+  "deterministic_predictions": true,
+  "eigenvalue_xml_preprocessing_s_3cases": 0.22062141000060365,
+  "scoring_process": {
+    "wall_s": 1.14,
+    "peak_rss_mb": 31.73828125
+  },
+  "dft_walltime_recorded": {
+    "ecut_ref_120_cg": {
+      "cpu_s": 22680.0,
+      "wall_s": 7740.0,
+      "mpi": 1,
+      "threads": 4,
+      "raw": "PWSCF        :      6h18m CPU      2h 9m WALL"
+    },
+    "F_m005_cg": {
+      "cpu_s": 26760.0,
+      "wall_s": 9420.0,
+      "mpi": 1,
+      "threads": 4,
+      "raw": "PWSCF        :      7h26m CPU      2h37m WALL"
+    },
+    "F_p020_cg": {
+      "cpu_s": 7380.0,
+      "wall_s": 8220.0,
+      "mpi": 1,
+      "threads": 1,
+      "raw": "PWSCF        :      2h 3m CPU      2h17m WALL"
+    },
+    "ecut_hi_140_cg": {
+      "cpu_s": 32940.0,
+      "wall_s": 11940.0,
+      "mpi": 1,
+      "threads": 4,
+      "raw": "PWSCF        :      9h 9m CPU      3h19m WALL"
+    },
+    "vac_hi_25_cg": {
+      "cpu_s": 47880.0,
+      "wall_s": 16500.0,
+      "mpi": 1,
+      "threads": 4,
+      "raw": "PWSCF        :     13h18m CPU      4h35m WALL"
+    }
+  },
+  "interpretation": "Inference (308 k, 16x16 eigenproblems after a thin SVD of a ~N_G x 16 matrix) takes seconds versus ~2 h recorded walltime per SCF. This is NOT a speed-up claim: two anchor SCFs (plus their wavefunctions) are prerequisites, the target SCF used 1 thread whereas anchors used 4, and only one held-out field was tested."
+}

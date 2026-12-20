@@ -1,0 +1,25 @@
+{
+  "fermi_referenced": {
+    "n_band_k_pairs": 116,
+    "median_ratio": 16.174924568229805,
+    "iqr": [
+      12.496868648014026,
+      18.4127011646369
+    ],
+    "fraction_ratio_positive": 1.0
+  },
+  "mean_aligned_per_k": {
+    "n_band_k_pairs": 102,
+    "median_ratio": 14.51155972010404,
+    "iqr": [
+      13.088621653510598,
+      14.974805906980531
+    ],
+    "fraction_ratio_positive": 1.0
+  },
+  "expectation": {
+    "linear_in_F": -4.0,
+    "even_quadratic_in_F": 16.0
+  },
+  "caveat": "Only band-k pairs with |E(-0.05)-E(0)| > 0.5 meV are used; most shifts are smaller."
+}

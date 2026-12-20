@@ -1,0 +1,48 @@
+{
+  "source": "Corresponding author confirmation (20 December 2026), reported as read directly from original QE blg.save/data-file-schema.xml for the three benchmark cases. Full XML files were not supplied for independent inspection.",
+  "confirmed_cases": [
+    "ecut_ref_120_cg",
+    "F_m005_cg",
+    "F_p020_cg"
+  ],
+  "input.electric_potential": "sawtooth_potential",
+  "input.dipole_correction": true,
+  "edir": 3,
+  "emaxpos": 0.85,
+  "eopreg": 0.1,
+  "signed_eamp_au": {
+    "ecut_ref_120_cg": 0.0,
+    "F_m005_cg": -0.000972345271,
+    "F_p020_cg": 0.003889381086
+  },
+  "cell_height_bohr": 44.12510501,
+  "z_layer_bohr": [
+    18.89726125,
+    25.22784376
+  ],
+  "carbon_atoms_each_layer": 2,
+  "derived": {
+    "bohr_to_angstrom": 0.529177210903,
+    "cell_height_A": 23.34999999999379,
+    "z_layer_A": [
+      10.000000001980338,
+      13.349999998013452
+    ],
+    "fractional_z": [
+      0.42826552471019264,
+      0.5717344752898074
+    ],
+    "interlayer_distance_A": 3.3499999960331124,
+    "reset_fractional": [
+      0.85,
+      0.95
+    ],
+    "reset_interval_A": [
+      19.84749999999472,
+      22.1824999999941
+    ],
+    "minimum_normal_separation_A": 6.49750000198127,
+    "reset_in_vacuum": true
+  },
+  "scope": "Geometry and explicit flags apply to three benchmark cases only. Five-case sawtooth parameter extracts are retained separately. No new calculation was run."
+}

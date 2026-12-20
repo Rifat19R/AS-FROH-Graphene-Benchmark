@@ -1,0 +1,130 @@
+{
+  "ecut_140_vs_120": {
+    "case": "ecut_hi_140_cg",
+    "max_abs_kpt_diff_2pi_over_alat": 0.0,
+    "fermi_shift_mev": -0.02701145775629854,
+    "fermi_referenced_rmse_mev_per_k": {
+      "mean": 0.04791122743233047,
+      "median": 0.04818237724037721,
+      "p95": 0.0487158272805748,
+      "max": 0.04888085590903253
+    },
+    "mean_aligned_rmse_mev_per_k": {
+      "mean": 0.01642517056797242,
+      "median": 0.01642591991452271,
+      "p95": 0.01985669823657408,
+      "max": 0.020309201253915
+    },
+    "absolute_rmse_mev_per_k": {
+      "mean": 0.024396422706223456,
+      "median": 0.02472800542623222,
+      "p95": 0.025988596431963933,
+      "max": 0.026094558997146706
+    },
+    "max_abs_band_error_fermi_ref_mev": 0.06586531276298047,
+    "band_resolved_max_abs_mev": [
+      0.04933263212336669,
+      0.05039765346559477,
+      0.05723417793923602,
+      0.05665880915550758,
+      0.06586531276298047,
+      0.06306962580282516,
+      0.05941288632982378,
+      0.05977496371833979
+    ],
+    "scf_total_energy_delta_mev_NOT_SPECTRAL": -0.41055109556964453
+  },
+  "vac_25_vs_23p35": {
+    "case": "vac_hi_25_cg",
+    "max_abs_kpt_diff_2pi_over_alat": 0.0,
+    "fermi_shift_mev": -572.9415350594467,
+    "fermi_referenced_rmse_mev_per_k": {
+      "mean": 0.09394631901683402,
+      "median": 0.09428872423676438,
+      "p95": 0.09721242411736998,
+      "max": 0.09736994720731859
+    },
+    "mean_aligned_rmse_mev_per_k": {
+      "mean": 0.04266159274483351,
+      "median": 0.04250554560276188,
+      "p95": 0.048343538103651364,
+      "max": 0.051179145266163205
+    },
+    "absolute_rmse_mev_per_k": {
+      "mean": 572.8578963374554,
+      "median": 572.8576913428835,
+      "p95": 572.860167018505,
+      "max": 572.8614397654068
+    },
+    "max_abs_band_error_fermi_ref_mev": 0.13147059678964013,
+    "band_resolved_max_abs_mev": [
+      0.1309951230279438,
+      0.13147059678964013,
+      0.12678251711051303,
+      0.12300569071399536,
+      0.10096807652715256,
+      0.09840513495884551,
+      0.08664592162244134,
+      0.08628552864653471
+    ],
+    "scf_total_energy_delta_mev_NOT_SPECTRAL": 0.019746087446037563
+  },
+  "combined_floor_fermi_ref_quadrature_mev_per_k": {
+    "mean": 0.10546011697495444,
+    "median": 0.10595193450730295,
+    "p95": 0.10837881602051197,
+    "max": 0.10878081352117533
+  },
+  "paired_improvement_vs_floor": {
+    "improvement_vs_Bnear_mev": {
+      "mean": 1.3502604875775963,
+      "median": 1.1722219733698969,
+      "p95": 2.7468686313730766,
+      "max": 3.5907105116494376
+    },
+    "improvement_vs_B0_mev": {
+      "mean": 1.6022467863377439,
+      "median": 1.3865266045651914,
+      "p95": 3.1328894791877837,
+      "max": 4.169024169729536
+    },
+    "fraction_k_improvement_vs_Bnear_gt_1x_floor": 1.0,
+    "fraction_k_improvement_vs_Bnear_gt_5x_floor": 1.0,
+    "fraction_k_improvement_vs_B0_gt_5x_floor": 1.0,
+    "mean_improvement_vs_Bnear_over_mean_floor": 12.794234524190157,
+    "asfroh_mean_rmse_over_mean_floor": 30.974855199413533,
+    "caveat": "Floor measured at F=0 only; field-dependent convergence of the F=-0.05 and +0.20 runs was NOT tested (no high-cutoff/vacuum runs exist at finite field). Anchors and target share identical numerical settings, so part of the absolute floor cancels in paired comparisons; the floor is used conservatively."
+  },
+  "xml_vs_derived_npz": {
+    "ecut_ref_120_cg": {
+      "max_abs_eig_diff_ev": 0.0,
+      "fermi_diff_ev": 0.0,
+      "max_abs_kpt_diff": 0.0,
+      "max_abs_occ_diff": 0.0
+    },
+    "ecut_hi_140_cg": {
+      "max_abs_eig_diff_ev": 0.0,
+      "fermi_diff_ev": 0.0,
+      "max_abs_kpt_diff": 0.0,
+      "max_abs_occ_diff": 0.0
+    },
+    "vac_hi_25_cg": {
+      "max_abs_eig_diff_ev": 0.0,
+      "fermi_diff_ev": 0.0,
+      "max_abs_kpt_diff": 0.0,
+      "max_abs_occ_diff": 0.0
+    },
+    "F_m005_cg": {
+      "max_abs_eig_diff_ev": 0.0,
+      "fermi_diff_ev": 0.0,
+      "max_abs_kpt_diff": 0.0,
+      "max_abs_occ_diff": 0.0
+    },
+    "F_p020_cg": {
+      "max_abs_eig_diff_ev": 0.0,
+      "fermi_diff_ev": 0.0,
+      "max_abs_kpt_diff": 0.0,
+      "max_abs_occ_diff": 0.0
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "comparator": "Q2_even_band_quadratic: E0 + 16 (E1 - E0), per band, Fermi-referenced",
+  "classification": "POST-HOC, symmetry-informed baseline (defined after target inspection); anchor-only at inference",
+  "beta": 16.0,
+  "n_valid_k": 308,
+  "blocked_k": [
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324
+  ],
+  "inputs_sha256": {
+    "quadratic_direct_replay_308k.csv": "498d79b360f381fd801bd995521692fec2e0539fc822d88890684118548db7bd",
+    "f02_corrected_baselines_308k.csv": "5a003aa990d3c97145a912c1415c02b2f1465f35a9e47436662f2558fc61f9be"
+  },
+  "replay_csv_crosscheck": {
+    "max_abs_diff_quad_mev": 3.552713678800501e-15,
+    "max_abs_diff_asfroh_mev": 0.0
+  },
+  "quadratic": {
+    "fermi": {
+      "mean": 1.3876313997337586,
+      "median": 1.1876324707507595,
+      "max": 31.639356643571574,
+      "star_mean": 2.041972668628062
+    },
+    "aligned": {
+      "mean": 0.9676571845255763,
+      "median": 0.7743884627675559,
+      "max": 30.75330448020438,
+      "star_mean": 1.6179451667209643
+    },
+    "maxabs_max": 53.281985727498316,
+    "argmax_ik": 115
+  },
+  "asfroh": {
+    "fermi": {
+      "mean": 3.268982056341037,
+      "median": 3.20969913634273,
+      "max": 8.751704457798317,
+      "star_mean": 3.4041396525517698
+    },
+    "aligned": {
+      "mean": 1.1769357928948778,
+      "median": 1.0739078361751826,
+      "max": 8.746533716885219,
+      "star_mean": 1.3901043201440877
+    }
+  },
+  "quad_vs_asfroh": {
+    "quad_wins_k": 306,
+    "asfroh_wins_k": [
+      115,
+      229
+    ],
+    "mean_rmse_reduction_pct": 57.551574899529086,
+    "mean_paired_diff_mev": 1.881350656607279,
+    "median_paired_diff_mev": 2.0079531943036066,
+    "star_wins": 36,
+    "n_stars": 37,
+    "star_bootstrap_95ci_mean_diff_mev": [
+      1.4942406980059344,
+      2.0703121822750647
+    ],
+    "aligned_quad_wins_k": 305,
+    "k_where_diff_exceeds_5x_floor": 306
+  },
+  "quad_vs_persistence": {
+    "wins_vs_Bnear": 306,
+    "wins_vs_B0": 306,
+    "wins_vs_B6": 306,
+    "wins_vs_EQ8": 306
+  },
+  "excluding_KKprime": {
+    "k_excluded": [
+      115,
+      229
+    ],
+    "quad_mean": 1.1899077053348397,
+    "quad_max": 2.2835726912815426,
+    "asfroh_mean": 3.2331472695891232,
+    "quad_wins": 306,
+    "n": 306
+  },
+  "KKprime": {
+    "quad_rmse": [
+      31.639356643571574,
+      31.639356641965108
+    ],
+    "asfroh_rmse": [
+      8.751704457798317,
+      8.75170440096943
+    ],
+    "band8_9_gap_F0_mev": {
+      "115": 0.010943524594519971,
+      "229": 0.010943524603401755
+    },
+    "note": "Neither predictor is reliable at K/K': AS-FROH selects a zero-fill placeholder; the sorted-band quadratic assumes analytic even response, which fails where bands 8/9 are degenerate at F=0 and the gap opens non-analytically."
+  },
+  "claimed_values_check": {
+    "quad_mean": {
+      "claimed": 1.3876313997337586,
+      "recomputed": 1.3876313997337586,
+      "abs_diff": 0.0
+    },
+    "quad_median": {
+      "claimed": 1.1876324707507595,
+      "recomputed": 1.1876324707507595,
+      "abs_diff": 0.0
+    },
+    "quad_max": {
+      "claimed": 31.639356643571578,
+      "recomputed": 31.639356643571574,
+      "abs_diff": 3.552713678800501e-15
+    },
+    "asfroh_mean": {
+      "claimed": 3.268982056341037,
+      "recomputed": 3.268982056341037,
+      "abs_diff": 0.0
+    },
+    "wins": {
+      "claimed": 306,
+      "recomputed": 306,
+      "abs_diff": 0
+    },
+    "reduction_pct": {
+      "claimed": 57.551574899529086,
+      "recomputed": 57.551574899529086,
+      "abs_diff": 0.0
+    }
+  },
+  "bootstrap": {
+    "unit": "symmetry star",
+    "n": 5000,
+    "seed": 20261220
+  }
+}

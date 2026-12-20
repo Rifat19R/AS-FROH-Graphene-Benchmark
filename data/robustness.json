@@ -1,0 +1,338 @@
+{
+  "R1_occupations": {
+    "ecut_ref_120_cg": {
+      "min_occ_bands_1_8": 0.5001185420151169,
+      "max_occ_band_9": 0.4998814579819763,
+      "n_k_fractional_band8_lt_0.999": 2,
+      "k_with_fractional_band8": [
+        115,
+        229
+      ],
+      "band8_minus_EF_max_mev": -4.744431231370694,
+      "gap_band9_minus_band8_mev": {
+        "mean": 6819.462292450966,
+        "median": 6965.162512419918,
+        "min": 0.010943524594519971,
+        "max": 10984.006960815432
+      },
+      "argmin_gap89_ik": 115
+    },
+    "F_m005_cg": {
+      "min_occ_bands_1_8": 0.5983733082895408,
+      "max_occ_band_9": 0.4016266917080775,
+      "n_k_fractional_band8_lt_0.999": 2,
+      "k_with_fractional_band8": [
+        115,
+        229
+      ],
+      "band8_minus_EF_max_mev": -9.210022818403996,
+      "gap_band9_minus_band8_mev": {
+        "mean": 6812.721100178976,
+        "median": 6965.0452665074845,
+        "min": 9.16031342253465,
+        "max": 10964.262528052941
+      },
+      "argmin_gap89_ik": 229
+    },
+    "F_p020_cg": {
+      "min_occ_bands_1_8": 0.8795962083236379,
+      "max_occ_band_9": 0.1204037916734838,
+      "n_k_fractional_band8_lt_0.999": 2,
+      "k_with_fractional_band8": [
+        115,
+        229
+      ],
+      "band8_minus_EF_max_mev": -22.911910896393216,
+      "gap_band9_minus_band8_mev": {
+        "mean": 6676.264818180756,
+        "median": 6832.340874761483,
+        "min": 41.56283448279385,
+        "max": 10610.463305676425
+      },
+      "argmin_gap89_ik": 229
+    }
+  },
+  "R2_kpoint_alignment": {
+    "max_abs_kpts_diff_anchor1_vs_anchor0": 0.0,
+    "max_abs_kpts_diff_target_vs_anchor0": 0.0,
+    "max_abs_wfc_header_xk_diff_vs_xml": 0.3044883629280455,
+    "target_vs_anchor_G_vector_mismatch_k": []
+  },
+  "R3_metadata_orthonormality": {
+    "header_anomalies": [],
+    "max_abs_CdagC_minus_I_16bands": {
+      "ecut_ref_120_cg": 3.907985046680551e-13,
+      "F_m005_cg": 1.1182166304024577e-12,
+      "F_p020_cg": 1.4057643937803732e-12
+    }
+  },
+  "R4_svd": {
+    "s1_s8": {
+      "mean": 1.4142135308186659,
+      "median": 1.4142135597623262,
+      "min": 1.414201028612283,
+      "max": 1.4142135621423126
+    },
+    "s9_s16": {
+      "mean": 0.00017307898872848592,
+      "median": 8.593236681084598e-05,
+      "min": 2.554921684542084e-05,
+      "max": 0.005954046688055099
+    },
+    "s16_min": 2.554921684542084e-05,
+    "s16_argmin_ik": 264,
+    "s8_over_s9_min": 237.51930455121013,
+    "note": "[C0 C1] singular values: s_i = sqrt(1 +/- cos theta_i). s9..s16 measure the small field-induced rotation; directions 9-16 are differences of nearly parallel anchor states.",
+    "threshold_sweep": {
+      "1e-10": {
+        "mean_rmse_mev": 3.2689820563410374,
+        "max_rmse_mev": 8.751704457798315,
+        "q_values": [
+          16
+        ]
+      },
+      "1e-06": {
+        "mean_rmse_mev": 3.2689820563410374,
+        "max_rmse_mev": 8.751704457798315,
+        "q_values": [
+          16
+        ]
+      },
+      "1e-05": {
+        "mean_rmse_mev": 3.2689820563410374,
+        "max_rmse_mev": 8.751704457798315,
+        "q_values": [
+          16
+        ]
+      },
+      "1e-04": {
+        "mean_rmse_mev": 3.2683660614835675,
+        "max_rmse_mev": 8.75165608770172,
+        "q_values": [
+          10,
+          11,
+          12
+        ]
+      },
+      "1e-03": {
+        "mean_rmse_mev": 3.2587808027202976,
+        "max_rmse_mev": 8.90719902741137,
+        "q_values": [
+          8,
+          9
+        ]
+      },
+      "1e-02": {
+        "mean_rmse_mev": 3.286361787545947,
+        "max_rmse_mev": 13.154670703301873,
+        "q_values": [
+          8
+        ]
+      }
+    }
+  },
+  "R5_gram_zero_fill_spurious": {
+    "gram_anchor0_eigs_top8_min": 0.9999999999999092,
+    "gram_anchor0_eigs_bottom8_max": 1.0576354073328372e-15,
+    "gram_anchor1_eigs_top8_min": 0.9999999999998499,
+    "gram_anchor1_eigs_bottom8_max": 1.1766226791027566e-15,
+    "missing_spectral_mass_per_anchor": "8 of 16 basis dimensions (exact by construction)",
+    "pred_e9_minus_e8_mev": {
+      "mean": 3289.4162989717647,
+      "median": 3278.5706063678394,
+      "min": 0.0015186408108005458,
+      "max": 5497.548880361579
+    },
+    "upper8_eigs_max_abs_mev": {
+      "mean": 0.13353812250189098,
+      "median": 0.03689035303170743,
+      "min": 0.015799732197080786,
+      "max": 13.12620621468539
+    },
+    "interpretation": "H_a is zero on the 8 basis directions outside span(C_a): those directions carry energy 0 = E_F of each anchor (zero-fill). The 8 upper eigenvalues of H_hat are therefore non-physical placeholders near E_F; selecting the lowest 8 is valid only while all predicted occupied levels lie below them."
+  },
+  "R6_energy_reference": {
+    "constant_shift_max_pred_change_ev": {
+      "-5.0": 0.013101083832877442,
+      "-1.0": 0.013121041363642777,
+      "-0.1": 0.013125507977216422,
+      "0.1": 0.10000008723976059,
+      "1.0": 1.000003599423249,
+      "5.0": 5.0000239063444445
+    },
+    "constant_shift_mean_rmse_mev": {
+      "-5.0": 3.3115810945600344,
+      "-1.0": 3.3001776492355015,
+      "-0.1": 3.297887201360878,
+      "0.1": 3.39019685534903,
+      "1.0": 10.090608646342028,
+      "5.0": 791.9104540696218
+    },
+    "fermi_levels_ev": {
+      "ecut_ref_120_cg": -1.0069729622840182,
+      "F_m005_cg": -1.0973957816914452,
+      "F_p020_cg": -0.6496130827350075
+    },
+    "absolute_reference_mean_rmse_mev": {
+      "AS_FROH": 1.812465161852151,
+      "B0": 359.95735897547206,
+      "Bnear": 450.2708606241053
+    },
+    "note": "Absolute QE eigenvalues with a sawtooth field are referenced to an arbitrary potential zero that moves with eamp; they are reported for sensitivity only."
+  },
+  "R7_truncation_16band": {
+    "mean_rmse_mev": 284.861886634452,
+    "max_rmse_mev": 3907.16421268891,
+    "min_gram_eig_basis_in_anchor0_bands1_16": 2.011392904454812e-15,
+    "caveat": "bands 9-16 converged with diago_full_acc=.false.; sensitivity probe only"
+  },
+  "R8_subspace_metric": {
+    "D_b0": {
+      "mean": 0.0008147753282166389,
+      "median": 1.9967177870006125e-06,
+      "min": 1.5059039650822115e-06,
+      "max": 0.1251713286034688
+    },
+    "D_bnear": {
+      "mean": 0.0008164350121816192,
+      "median": 3.1109575051035954e-06,
+      "min": 2.3340749828459906e-06,
+      "max": 0.1252580870301202
+    },
+    "D_as_froh": {
+      "mean": 0.0008114686890826113,
+      "median": 1.6453571283214785e-09,
+      "min": 1.4116223745475054e-09,
+      "max": 0.12496574416435169
+    },
+    "maxangle_b0_deg": {
+      "mean": 0.7548815842012129,
+      "median": 0.17473110983787277,
+      "min": 0.13708709776467218,
+      "max": 89.99878338058419
+    },
+    "maxangle_bnear_deg": {
+      "mean": 0.7969186334896947,
+      "median": 0.21793827748302885,
+      "min": 0.17074821619585429,
+      "max": 89.99999698821843
+    },
+    "maxangle_as_froh_deg": {
+      "mean": 0.5848081468067557,
+      "median": 0.005680527870937522,
+      "min": 0.005155887731470214,
+      "max": 89.03118923687639
+    },
+    "wins_D_as_froh_lt_bnear": 308
+  },
+  "B5_random_complement_q16": {
+    "mean": 3.2600374977729025,
+    "median": 3.1991730326307817,
+    "min": 3.1412773347734673,
+    "max": 8.739229500372856
+  },
+  "R9_symmetry": {
+    "candidate_ops_max_eig_dev_mev": {
+      "C6^0": 0.0,
+      "sigma.C6^0": 1.610039568333832e-05,
+      "C6^1": 1.880280464661155e-05,
+      "sigma.C6^1": 1.6557860860189066e-05,
+      "C6^2": 1.880306932378062e-05,
+      "sigma.C6^2": 1.880306932378062e-05,
+      "C6^3": 7.567280135845067e-09,
+      "sigma.C6^3": 1.610048450118029e-05,
+      "C6^4": 1.880306932378062e-05,
+      "sigma.C6^4": 1.6557889281898497e-05,
+      "C6^5": 1.880280464661155e-05,
+      "sigma.C6^5": 1.880280464661155e-05
+    },
+    "validated_ops": [
+      "C6^0",
+      "C6^1",
+      "C6^2",
+      "C6^3",
+      "C6^4",
+      "C6^5",
+      "sigma.C6^0",
+      "sigma.C6^1",
+      "sigma.C6^2",
+      "sigma.C6^3",
+      "sigma.C6^4",
+      "sigma.C6^5"
+    ],
+    "n_stars_full_mesh": 37,
+    "n_stars_with_valid_k": 37,
+    "blocked_k_stars": [
+      3,
+      5,
+      8,
+      11,
+      15,
+      19,
+      24,
+      29
+    ],
+    "stars_entirely_blocked": [],
+    "star_mean_rmse_mev": {
+      "AS_FROH": 3.40413965255167,
+      "Bnear": 4.939550737327768,
+      "B0": 5.263498762958848
+    },
+    "star_wins_vs_Bnear": 37,
+    "star_wins_vs_B0": 37,
+    "grouped_bootstrap_95ci_mean_improvement_mev": {
+      "vs_Bnear": [
+        1.3196337050198876,
+        1.778647678682177
+      ],
+      "vs_B0": [
+        1.5847846886632486,
+        2.163835536226616
+      ],
+      "n_resamples": 5000,
+      "seed": 20261220,
+      "unit": "symmetry star"
+    },
+    "k22_star_partners": [
+      22,
+      33,
+      56,
+      69,
+      88,
+      90,
+      254,
+      256,
+      275,
+      288,
+      311,
+      322
+    ],
+    "k22_partners_legacy_equal_rank_h_mev": {
+      "22": 165.3516740263209,
+      "33": 4.975039674830261,
+      "56": 4.975580050740805,
+      "69": 4.974828036613483,
+      "88": 4.958910435722148,
+      "90": 4.947044478360744,
+      "254": 4.975036583942586,
+      "256": 4.976085189457006,
+      "275": 4.964121653361001,
+      "288": 4.971571098481188,
+      "311": null,
+      "322": null
+    },
+    "k22_partners_asfroh_rmse_mev": {
+      "22": 3.285700590593464,
+      "33": 3.285700811793808,
+      "56": 3.2856998878128385,
+      "69": 3.2857001393426497,
+      "88": 3.28570026069716,
+      "90": 3.2856991799130997,
+      "254": 3.285699838118965,
+      "256": 3.2856992978767274,
+      "275": 3.285701442873489,
+      "288": 3.2857004620453973
+    },
+    "caveat": "Operations accepted only if eigenvalues of all three cases agree within 0.1 meV under the k-mapping; this is a necessary (spectral) check, not a full wavefunction-level symmetry proof. Stars are correlated, not iid."
+  }
+}

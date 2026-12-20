@@ -1,0 +1,10 @@
+{
+  "full_mesh_n": 324,
+  "full_mesh_mean_mev": 0.10546011697495444,
+  "full_mesh_max_mev": 0.10878081352117533,
+  "predictor_subset_n": 308,
+  "predictor_subset_mean_mev": 0.10553663722707665,
+  "predictor_subset_max_mev": 0.10878081352117533,
+  "AS_FROH_improvement_gt_5x_corresponding_scale": 308,
+  "Q2_improvement_gt_5x_corresponding_scale": 306
+}
